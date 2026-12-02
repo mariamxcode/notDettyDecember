@@ -15,7 +15,7 @@ System.out.println(boxCalculator(numberOfPeople, pizzaType));
 public static int boxCalculator(int numberOfPeople, String pizzaType){
 int box =0 ;
 int numberOfSlice =0;
-if(pizzaType.equalsIgnoreCase("Sapa Size")){
+if(pizzaType.equalsIgnoreCase(" Sapa Size")){
 	 numberOfSlice =4;
 	 box = (int)Math.ceil(numberOfPeople/(double)numberOfSlice);
 }else if(pizzaType.equalsIgnoreCase("Small Money")){

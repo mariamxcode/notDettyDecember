@@ -1,21 +1,21 @@
 import math
-def box_calculator(numberOfPeople,pizzaType):
+def box_calculator(number_of_people,pizza_type):
     box = 0 
-    numberOfSlice = 0
-    if pizzaType=="Sapa Size":
-        numberOfSlice =4
-        box = math.ceil(numberOfPeople/numberOfSlice);
-    elif pizzaType=="Small Money":
-        numberOfSlice =6
-        box =math.ceil(numberOfPeople/numberOfSlice);
-    elif pizzaType=="Big boys":
-        numberOfSlice =8
-        box = math.ceil(numberOfPeople/numberOfSlice);
-    elif pizzaType=="Odogwu":
-        numberOfSlice =12
-        box = math.ceil(numberOfPeople/numberOfSlice);
+    number_of_slice = 0
+    if pizza_type=="Sapa Size":
+        number_of_slice =4
+       box = math.ceil(number_of_people/number_slice);
+    elif pizza_type=="Small Money":
+         number_of_slice =6
+        box = math.ceil(number_of_people/number_slice);
+    elif pizza_type=="Big boys":
+         number_of_slice =8
+        box = math.ceil(number_of_people/number_slice);
+    elif pizza_type=="Odogwu":
+      number_of_slice=12
+        box = math.ceil(number_of_people/number_slice);
 	
     return box;
-numberOfPeople = int(input("Number of People: "))
-pizzaType = input("Pizza Type: ")
-print(box_calculator(numberOfPeople, pizzaType ))
+number_of_people = int(input("Number of People: "))
+pizza_type = input("Pizza Type: ")
+print(box_calculator(number_of_people, pizza_type ))

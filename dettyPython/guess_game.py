@@ -1,19 +1,19 @@
 import random
 rand = random.random()
-correctGuess=random.randInt(1,100);
+correct_guess=random.randInt(1,100);
 attempt = 1;
 number = 0;
-print(correctGuess);
-while(number != correctGuess):
+print(correct_guess);
+while(number != correct_guess):
 	number = input("Enter a number");
-	if(number == correctGuess):
+	if(number == correct_guess):
 		break
-	if(number < correctGuess):
+	if(number < correct_guess):
 		print("Lower ! Try Again");
 		attempt+=1
-	elif(number > correctGuess){
+	elif(number > correct_guess){
 		print("Higher ! Try Again");
 		attempt+=1
     else:
-        hjhjprint("Invalid Input");
+        print("Invalid Input");
 print(f"You won :) after   Attempts");

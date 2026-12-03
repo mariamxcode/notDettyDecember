@@ -1,15 +1,15 @@
 
-def wageCalculator(successfulDelivery):
+def wage_calculator(successful_delivery):
     wage = 0
     BASEPAY = 5000
-    if successfulDelivery < 50:
-        wage = (successfulDelivery*160)+BASEPAY
-    elif successfulDelivery < 59:
-        wage =  (successfulDelivery*200)+BASEPAY
-    elif successfulDelivery < 69:
-        wage =  (successfulDelivery*250)+BASEPAY
+    if successful_delivery < 50:
+        wage = (successful_delivery*160)+BASEPAY
+    elif successful_delivery < 59:
+        wage =  (successful_delivery*200)+BASEPAY
+    elif successful_delivery < 69:
+        wage =  (successful_delivery*250)+BASEPAY
     else :
-        wage = (successfulDelivery*500)+BASEPAY
+        wage = (successful_delivery*500)+BASEPAY
 	
     return wage;
 
@@ -17,5 +17,5 @@ def wageCalculator(successfulDelivery):
 
 
 
-print( wageCalculator(80))
-print( wageCalculator(25))
+print( wage_calculator(80))
+print( wage_calculator(25))

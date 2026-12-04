@@ -1,6 +1,9 @@
-numbers=[1,2,3,4,5,6]
+let numbers = {1,2,3,4,5,6};
+
 for index in range(len(numbers)):
-	let holder = numbers[index];
-	number[(numbers.length-1)-index]=holder
+    for revIndex in range(len(numbers)-1,0,-1){
+        holder  = numbers[revIndex];
+        numbers[revIndex] =numbers[index];
+        numbers[index]=holder;
 
 print(numbers)

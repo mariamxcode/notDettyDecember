@@ -1,13 +1,13 @@
 import java.util.Arrays;
-public class FibonaccunacciNumber{
+public class FibonacciNumber{
 
 public static void main(String ...args){
-int [] fibonaccu = new int [100];
-fibonaccu[0]=0;
-fibonaccu[1] = 1;
+int [] fibonacci = new int [100];
+fibonacci[0]=0;
+fibonacci[1] = 1;
 for(int number = 2; number < 100 ; number++){
-fibonaccu[number] = fibonaccu[number-1] + fibonaccu[number-2];
+fibonacci[number] = fibonacci[number-1] + fibonacci[number-2];
 }
-System.out.print(Arrays.toString(fibonaccu));
+System.out.print(Arrays.toString(fibonacci));
 }
 }

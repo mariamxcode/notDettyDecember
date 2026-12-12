@@ -11,7 +11,7 @@ public void  testToFindTheModeInASetOfNumber(){
 int [] numbers = {1,2,1,1,3};
 int actualMode = 1;
 int expectedMode = ModeFinder.mode(numbers);
-assertEquals(expectedMode,expectedMode);
+assertEquals(expectedMode,actualMode);
 }
 
 

@@ -10,64 +10,64 @@ if(day >=0  && day<=12){
 switch(day){
   case 1:
     theDay = "first";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(1);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
   case 2:
     theDay = "second";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(2);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+    
   case 3:
     theDay = "third";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(3);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+  
   case 4:
     theDay = "fourth";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(4);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
   case 5:
     theDay = "fifth";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(5);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
   case 6:
     theDay = "sixth";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(6);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+  
   case 7:
     theDay = "seventh";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(7);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
   case 8:
     theDay = "eighth";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(8);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+    
   case 9:
     theDay = "ninth";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(8);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
   case 10:
     theDay = "tenth";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(9);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
   case 11:
     theDay = "eleventh";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(11);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
   case 12:
     theDay = "twelfth";
-    songOfTheDay = theDaysSong(day);
+    songOfTheDay = theDaysSong(12);
     System.out.println("On the "+theDay+" my true love sent to me: \n"+songOfTheDay);
-    break;
+   
 }
 }else{
 System.out.println(theDaysSong(day));
@@ -75,16 +75,19 @@ System.out.println(theDaysSong(day));
 }
 
 public static String theDaysSong(int day){
-String[] thingSent = {"A partridge in a pear tree ","Two turtle doves ","Three French hens ","Four calling birds ","Five golden rings ","Six geese a-laying ","Seven swans a-swimming ","Eight maids a-milking ","Nine ladies dancing ","Ten lords a-leaping ","Eleven pipers piping ","Twelve drummers drumming "};
-
+String[] thingSent ={"A partridge in a pear tree\n","Two turtle doves\n","Three French hens\n","Four calling birds\n","Five golden rings\n","Six geese a-laying\n","Seven swans a-swimming\n","Eight maids a-milking\n","Nine ladies dancing\n","Ten lords a-leaping\n","Eleven pipers piping\n","Twelve drummers drumming\n"};
 if(day >=0 && day<=thingSent.length){
 String songOfTheDay ="";
-for(int index = 0; index < day; index++){
+for(int index = day-1; index >=0; index--){
 songOfTheDay+=thingSent[index];
 }
 return songOfTheDay;
 }
-return "Do you have Christmas for the long";
+return "Do you have Christmas for this long";
 }
 
 }
+
+
+
+

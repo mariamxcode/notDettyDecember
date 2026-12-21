@@ -1,9 +1,9 @@
 def the_days_song(day):
-    thing_sent = ["A partridge in a pear tree ","Two turtle doves ","Three French hens ","Four calling birds ","Five golden rings ","Six geese a-laying ","Seven swans a-swimming ","Eight maids a-milking ","Nine ladies dancing ","Ten lords a-leaping ","Eleven pipers piping ","Twelve drummers drumming "];
+    thing_sent = ["A partridge in a pear tree\n","Two turtle doves\n","Three French hens\n","Four calling birds\n","Five golden rings\n","Six geese a-laying\n","Seven swans a-swimming\n","Eight maids a-milking\n","Nine ladies dancing\n","Ten lords a-leaping\n","Eleven pipers piping\n","Twelve drummers drumming\n"];
 
     if(day >=0 and day<=len(thing_sent)):
         song_of_the_day ="";
-        for index in range(day):
+        for index in range(day-1,-1,-1):
             song_of_the_day+=thing_sent[index];
         return song_of_the_day;
     return "Do you have Christmas for the long";
